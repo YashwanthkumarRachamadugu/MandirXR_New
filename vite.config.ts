@@ -15,16 +15,6 @@ export default defineConfig(({ mode }) => ({
     watch: {
       ignored: ["**/.manual-build/**", "**/Deliverables/**", "**/*.tmp", "**/*.docx", "**/*.pptx"],
     },
-    proxy: {
-      "/api": {
-        target: "http://localhost:5000",
-        changeOrigin: true,
-      },
-      "/generate-info": {
-        target: "http://localhost:5000",
-        changeOrigin: true,
-      },
-    },
   },
   plugins: [react(), mode === "development" && componentTagger()].filter(Boolean),
   resolve: {
