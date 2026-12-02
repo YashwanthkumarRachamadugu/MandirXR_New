@@ -33,9 +33,9 @@ MandirXR_Presentation.pptx
 *.pptx
 
 # Large 3D model files
-kedarnathtemple.glb
-meenakshi.glb
-RamMandir.glb
+public/models/kedarnathtemple.glb
+public/models/meenakshi.glb
+public/models/RamMandir.glb
 
 # Editor & OS files
 .vscode/*
