@@ -32,6 +32,11 @@ MandirXR_Presentation.pptx
 *.docx
 *.pptx
 
+# Large 3D model files
+kedarnathtemple.glb
+meenakshi.glb
+RamMandir.glb
+
 # Editor & OS files
 .vscode/*
 !.vscode/extensions.json
